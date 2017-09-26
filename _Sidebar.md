@@ -6,4 +6,4 @@
     * [Portfolio Count](https://github.com/prabhal/sample-wiki/wiki/Portfolio-Count)
     * [Elan ID](https://github.com/prabhal/sample-wiki/wiki/Elan-ID)
     * [Data Fields](https://github.com/prabhal/sample-wiki/wiki/Data-Fields)
-* [Status Codes] (https://github.com/prabhal/sample-wiki/wiki/Status-Codes)
+* [Status Codes](https://github.com/prabhal/sample-wiki/wiki/Status-Codes)
