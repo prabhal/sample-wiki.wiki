@@ -1,2 +1,8 @@
 * [Home](https://github.com/prabhal/sample-wiki/wiki)
 * [API Reference](https://github.com/prabhal/sample-wiki/wiki/API-Reference)
+    * [Authorization API](https://github.com/prabhal/sample-wiki/wiki/Authorization-API)
+    * [Logout](https://github.com/prabhal/sample-wiki/wiki/Logout-API)
+    * [Property Details](https://github.com/prabhal/sample-wiki/wiki/Property-Details)
+    * [Portfolio Count](https://github.com/prabhal/sample-wiki/wiki/Portfolio-Count)
+    * [Elan ID](https://github.com/prabhal/sample-wiki/wiki/Elan-ID)
+    * [Data Fields](https://github.com/prabhal/sample-wiki/wiki/Data-Fields)
