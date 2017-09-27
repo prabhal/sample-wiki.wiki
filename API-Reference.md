@@ -1,8 +1,4 @@
 We have the following API
 
-* Authorisation
-* Logout
-* Property Details
-* Portfolio Count
-* Elan ID
-* Data Fields
+* [Authorization API](https://github.com/prabhal/sample-wiki/wiki/Authorization-API)
+* [Portfolio Count](https://github.com/prabhal/sample-wiki/wiki/Portfolio-Count)
